@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="INIF04KOSTKI.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            BackgroundColor="Beige"
+            Spacing="25"
+            HorizontalOptions="Center">
+            <Label FontSize="20" Padding="9" Margin="10, 0, 0, 0" Text="Gra w kości. Autor Danylo" BackgroundColor="Brown" TextColor="White"></Label>
+            <Button Clicked="LosujClick" HorizontalOptions="Center" Text="RZUĆ KOŚĆMI" BackgroundColor="Chocolate" TextColor="White"></Button>
+            <HorizontalStackLayout
+                BackgroundColor="White"
+                HorizontalOptions="Center">
+                <Image x:Name="x1" Source="question.jpg" HeightRequest="60" Margin="9"></Image>
+                <Image x:Name="x2" Source="question.jpg" HeightRequest="60" Margin="9"></Image>
+                <Image x:Name="x3" Source="question.jpg" HeightRequest="60" Margin="9"></Image>
+                <Image x:Name="x4" Source="question.jpg" HeightRequest="60" Margin="9"></Image>
+                <Image x:Name="x5" Source="question.jpg" HeightRequest="60" Margin="9"></Image>
+            </HorizontalStackLayout>
+            <Label HorizontalOptions="Center" Text="Wynik tego losowania:" x:Name="WynikL"></Label>
+            <Label HorizontalOptions="Center" Text="Wynik gry:" x:Name="WynikG"></Label>
+            <Button Margin="0, 0, 10, 0" HorizontalOptions="Center" Text="RESETUJ WYNIK" BackgroundColor="Chocolate" TextColor="White" Clicked="ResetClick"></Button>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

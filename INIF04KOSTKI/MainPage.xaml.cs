@@ -20,7 +20,27 @@
             x3.Source = $"k{n3}.jpg";
             x4.Source = $"k{n4}.jpg";
             x5.Source = $"k{n5}.jpg";
-            int WynikLos = n1 + n2 + n3 + n4 + n5;
+            int WynikLos = 0;
+            if (n1 == n2 || n1 == n3 || n1 == n4 || n1 == n5)
+            {
+                WynikLos = WynikLos + n1;
+            }
+            if (n2 == n1 || n2 == n3 || n2 == n4 || n2 == n5)
+            {
+                WynikLos = WynikLos + n2;
+            }
+            if (n3 == n1 || n2 == n3 || n3 == n4 || n3 == n5)
+            {
+                WynikLos = WynikLos + n3;
+            }
+            if (n4 == n1 || n2 == n4 || n4 == n3 || n4 == n5)
+            {
+                WynikLos = WynikLos + n4;
+            }
+            if (n5 == n1 || n2 == n5 || n5 == n3 || n4 == n5)
+            {
+                WynikLos = WynikLos + n5;
+            }
             WynikL.Text = $"Wynik tego losowania: {WynikLos}";
             WynikGry = WynikGry + WynikLos;
             WynikG.Text = $"Wynik gry: {WynikGry}";
